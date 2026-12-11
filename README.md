@@ -23,25 +23,7 @@ Transformo datos crudos en análisis eficaces para la toma de decisiones estrat�
 
 ## `02` — Stack tecnológico
 
-**Análisis y Visualización de Datos**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-161b22?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power%20BI-161b22?style=for-the-badge&logo=powerbi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tableau-161b22?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-161b22?style=for-the-badge&logo=r&logoColor=white"/>
-</p>
-
-**Desarrollo Backend & Herramientas de IA**
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-161b22?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=white"/>
-</p>
+<img src="assets/stack.svg" width="100%" alt="Python · Pandas · Power BI · Tableau · SQL · R · FastAPI · Next.js · MongoDB · Docker"/>
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -73,12 +55,13 @@ Transformo datos crudos en análisis eficaces para la toma de decisiones estrat�
 ## `06` — Actividad
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TakaraDasein&show_icons=true&hide_border=true&count_private=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&ring_color=ffffff"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TakaraDasein&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9"/>
+  <img src="https://streak-stats.demolab.com?user=TakaraDasein&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=c9d1d9&sideLabels=8b949e&dates=6e7681&stroke=30363d" width="100%"/>
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TakaraDasein&hide_border=true&area=true&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area_color=ffffff&title_color=ffffff"/>
-</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TakaraDasein/TakaraDasein/output/snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/TakaraDasein/TakaraDasein/output/snake.svg" alt="contribuciones"/>
+</picture>
 
 <p align="center">
   <a href="https://efren-portafolio.v1tr0.com/"><img src="assets/footer.svg" width="100%" alt="V1TR0"/></a>
