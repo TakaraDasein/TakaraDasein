@@ -36,7 +36,7 @@ Transformo datos crudos en análisis eficaces para la toma de decisiones estrat�
 ## `04` — Premios
 
 <p align="center">
-  <img src="assets/premios.svg" width="100%" alt="Datathon del Pacífico 2023 – 1er puesto · Hackathon UNGRD-PNUD 2026 – Finalista Top 3"/>
+  <img src="assets/banderas.svg" width="100%" alt="Datathon del Pacífico 2023 – 1er puesto · Hackathon UNGRD-PNUD 2026 – Finalista Top 3"/>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
