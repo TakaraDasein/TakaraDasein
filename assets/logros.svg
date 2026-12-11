@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210">
+  <style>
+    .card{opacity:0;animation:up .7s ease forwards}
+    @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    .h{font-family:'Courier New',monospace;font-weight:700;font-size:15px;fill:#fff;letter-spacing:1px}
+    .tag{font-family:'Courier New',monospace;font-size:11px;fill:#8b949e;letter-spacing:2px}
+    .p{font-family:'Courier New',monospace;font-size:12.5px;fill:#c9d1d9}
+    .spin{animation:spin 12s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+    .pulse{animation:pl 2s ease-in-out infinite}@keyframes pl{0%,100%{opacity:.3}50%{opacity:1}}
+  </style>
+  <g class="card" style="animation-delay:.1s">
+    <rect x="1" y="1" width="318" height="206" rx="10" fill="#0d1117" stroke="#30363d"/>
+    <g transform="translate(40,44)" fill="none" stroke="#fff" stroke-width="1.6">
+      <circle r="18"/><ellipse rx="8" ry="18" class="spin"/><line x1="-18" y1="0" x2="18" y2="0"/>
+    </g>
+    <text x="72" y="40" class="tag">EX-OCHA</text><text x="72" y="58" class="h">NACIONES UNIDAS</text>
+    <line x1="24" y1="84" x2="296" y2="84" stroke="#30363d"/>
+    <text class="p" x="24" y="112">Gestión de información</text>
+    <text class="p" x="24" y="132">humanitaria y dashboards</text>
+    <text class="p" x="24" y="152">estratégicos para la</text>
+    <text class="p" x="24" y="172">sub-oficina de Popayán.</text>
+    <circle cx="296" cy="186" r="3" fill="#fff" class="pulse"/>
+  </g>
+  <g class="card" style="animation-delay:.4s">
+    <rect x="341" y="1" width="318" height="206" rx="10" fill="#0d1117" stroke="#30363d"/>
+    <g transform="translate(380,44)" fill="none" stroke="#fff" stroke-width="1.6">
+      <path d="M-12 -16 H12 V-4 Q12 10 0 12 Q-12 10 -12 -4 Z"/><path d="M-12 -12 H-18 Q-18 0 -10 2 M12 -12 H18 Q18 0 10 2"/><line x1="0" y1="12" x2="0" y2="18"/><line x1="-8" y1="19" x2="8" y2="19"/>
+    </g>
+    <text x="412" y="40" class="tag">DATATHON 2023</text><text x="412" y="58" class="h">PRIMER PUESTO</text>
+    <line x1="364" y1="84" x2="636" y2="84" stroke="#30363d"/>
+    <text class="p" x="364" y="112">"Geovisor multivariado" para</text>
+    <text class="p" x="364" y="132">la prevención del</text>
+    <text class="p" x="364" y="152">reclutamiento forzado</text>
+    <text class="p" x="364" y="172">en el Cauca.</text>
+    <circle cx="636" cy="186" r="3" fill="#fff" class="pulse" style="animation-delay:.6s"/>
+  </g>
+  <g class="card" style="animation-delay:.7s">
+    <rect x="681" y="1" width="318" height="206" rx="10" fill="#0d1117" stroke="#30363d"/>
+    <g transform="translate(720,44)" fill="none" stroke="#fff" stroke-width="1.6">
+      <path d="M-6 -18 H6 M-4 -18 V-4 L-14 14 H14 L4 -4 V-18"/><circle cx="-3" cy="8" r="1.5" fill="#fff" class="pulse"/><circle cx="4" cy="4" r="1.5" fill="#fff" class="pulse" style="animation-delay:.8s"/>
+    </g>
+    <text x="752" y="40" class="tag">DATA LAB</text><text x="752" y="58" class="h">FUNDADOR</text>
+    <line x1="704" y1="84" x2="976" y2="84" stroke="#30363d"/>
+    <text class="p" x="704" y="112">Liderazgo de equipos</text>
+    <text class="p" x="704" y="132">multidisciplinarios en</text>
+    <text class="p" x="704" y="152">investigación social basada</text>
+    <text class="p" x="704" y="172">en datos en el Cauca.</text>
+    <circle cx="976" cy="186" r="3" fill="#fff" class="pulse" style="animation-delay:1.2s"/>
+  </g>
+</svg>

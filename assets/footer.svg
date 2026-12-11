@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90">
+  <defs><pattern id="d" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#21262d"/></pattern></defs>
+  <rect width="1000" height="90" rx="12" fill="#0d1117"/><rect width="1000" height="90" rx="12" fill="url(#d)"/>
+  <rect x="0.5" y="0.5" width="999" height="89" rx="12" fill="none" stroke="#30363d"/>
+  <g transform="translate(500,32)">
+    <polygon points="0,-14 12,-7 12,7 0,14 -12,7 -12,-7" fill="none" stroke="#e6edf3"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/></polygon>
+    <circle r="3" fill="#fff"><animate attributeName="r" values="2;4;2" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="500" y="72" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" letter-spacing="3" fill="#8b949e">DATA · TERRITORIO · DECISIONES — V1TR0</text>
+</svg>

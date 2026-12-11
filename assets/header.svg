@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#30363d"/></pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+    <clipPath id="reveal"><rect x="60" y="80" height="60" width="0"><animate attributeName="width" from="0" to="600" dur="2.2s" begin="0.3s" fill="freeze" calcMode="discrete" values="0;38;75;112;150;188;225;262;300;338;375;412;450;488;525;562;600" keyTimes="0;.0625;.125;.1875;.25;.3125;.375;.4375;.5;.5625;.625;.6875;.75;.8125;.875;.9375;1"/></rect></clipPath>
+  </defs>
+  <rect width="1000" height="280" rx="14" fill="#0d1117"/>
+  <rect width="1000" height="280" rx="14" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="999" height="279" rx="14" fill="none" stroke="#30363d"/>
+  <!-- esquinas -->
+  <g stroke="#e6edf3" stroke-width="2" fill="none">
+    <path d="M24 48 V24 H48"/><path d="M952 24 H976 V48"/><path d="M24 232 V256 H48"/><path d="M976 232 V256 H952"/>
+  </g>
+  <!-- linea de escaneo -->
+  <rect x="0" y="-60" width="1000" height="60" fill="url(#scan)">
+    <animate attributeName="y" from="-60" to="280" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="60" y="64" font-family="'Courier New',monospace" font-size="13" fill="#8b949e" letter-spacing="3">&gt; INIT PROFILE :: TAKARADASEIN</text>
+  <g clip-path="url(#reveal)">
+    <text x="60" y="122" font-family="'Courier New',monospace" font-weight="700" font-size="34" fill="#ffffff">ALVARO EFREN BOLAÑOS SCALANTE</text>
+  </g>
+  <rect x="60" y="96" width="16" height="32" fill="#ffffff">
+    <animate attributeName="x" from="60" to="664" dur="2.2s" begin="0.3s" fill="freeze" calcMode="discrete" values="64;102;139;176;214;252;289;326;364;402;439;476;514;552;589;626;664" keyTimes="0;.0625;.125;.1875;.25;.3125;.375;.4375;.5;.5625;.625;.6875;.75;.8125;.875;.9375;1"/>
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <line x1="60" y1="150" x2="60" y2="150" stroke="#e6edf3" stroke-width="1">
+    <animate attributeName="x2" from="60" to="700" dur="1.2s" begin="2.5s" fill="freeze"/>
+  </line>
+  <g font-family="'Courier New',monospace" font-size="16" fill="#c9d1d9" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="2.8s" fill="freeze"/>
+    <text x="60" y="186">Politólogo · Social Data Scientist · AI Specialist · Project Manager</text>
+    <text x="60" y="216" font-size="12" fill="#8b949e" font-style="italic">Transformando realidades sociales y territoriales a través del flujo inteligente de datos.</text>
+  </g>
+  <!-- radar -->
+  <g transform="translate(860,140)" fill="none" stroke="#484f58">
+    <circle r="80"/><circle r="55"/><circle r="30"/>
+    <line x1="-90" y1="0" x2="90" y2="0"/><line x1="0" y1="-90" x2="0" y2="90"/>
+    <g>
+      <path d="M0 0 L80 0 A80 80 0 0 0 56.6 -56.6 Z" fill="#ffffff" fill-opacity=".10" stroke="none"/>
+      <line x1="0" y1="0" x2="80" y2="0" stroke="#ffffff" stroke-width="1.5"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="-360" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <circle cx="35" cy="-40" r="3" fill="#fff" stroke="none"><animate attributeName="opacity" values="0;1;0" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="-45" cy="20" r="3" fill="#fff" stroke="none"><animate attributeName="opacity" values="0;0;1;0" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="20" cy="50" r="3" fill="#fff" stroke="none"><animate attributeName="opacity" values="1;0;0;0;1" dur="5s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="60" y="252" font-family="'Courier New',monospace" font-size="11" fill="#484f58" letter-spacing="2">COLOMBIA · V1TR0 · EST. DATA</text>
+</svg>

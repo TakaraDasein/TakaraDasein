@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+  <style>
+    .t{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:30px;fill:#fff;letter-spacing:2px}
+    .s{font-family:'Courier New',monospace;font-weight:700;font-size:13px;fill:#e6edf3}
+    .m{font-family:'Courier New',monospace;font-size:12px;fill:#8b949e}
+    .b1{animation:sway 6s ease-in-out infinite;transform-origin:250px 26px}
+    .b2{animation:sway 6s ease-in-out infinite;animation-delay:-3s;transform-origin:750px 26px}
+    @keyframes sway{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}}
+    .glow{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+    .shine{animation:shine 4.5s linear infinite}@keyframes shine{from{transform:translateX(0)}to{transform:translateX(340px)}}
+    .drip{animation:drip 1.6s ease-in infinite}@keyframes drip{0%{transform:translateY(0);opacity:1}100%{transform:translateY(16px);opacity:0}}
+    .wave{animation:wv 3s ease-in-out infinite}@keyframes wv{0%,100%{transform:translateX(-4px)}50%{transform:translateX(4px)}}
+  </style>
+  <defs>
+    <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <path id="tela" d="M-130 52 H130 V400 L0 360 L-130 400 Z"/>
+    <g id="banner">
+      <line x1="-175" y1="40" x2="175" y2="40" stroke="#8b949e" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-150 40 L0 6 L150 40" fill="none" stroke="#8b949e" stroke-width="1.5"/>
+      <rect x="-6" y="0" width="12" height="12" transform="rotate(45 0 6)" fill="#e6edf3"/>
+      <use href="#tela" fill="#0d1117" stroke="#e6edf3" stroke-width="2"/>
+      <path d="M-122 60 H122 V388 L0 350 L-122 388 Z" fill="none" stroke="#30363d"/>
+      <path d="M-60 72 H-14 M14 72 H60 M-60 330 H-14 M14 330 H60" stroke="#6e7681"/>
+      <rect x="-6" y="66" width="12" height="12" transform="rotate(45 0 72)" fill="#fff" class="glow"/>
+      <rect x="-6" y="324" width="12" height="12" transform="rotate(45 0 330)" fill="#fff" class="glow"/>
+      <path d="M-50 92 H50 V150 Q50 178 0 192 Q-50 178 -50 150 Z" fill="none" stroke="#e6edf3" stroke-width="1.5"/>
+      <rect x="-25" y="234" width="50" height="1.5" fill="#fff"/>
+      <g stroke="#6e7681"><line x1="-110" y1="402" x2="-110" y2="430"/><line x1="-80" y1="390" x2="-80" y2="420"/><line x1="-50" y1="379" x2="-50" y2="405"/><line x1="50" y1="379" x2="50" y2="405"/><line x1="80" y1="390" x2="80" y2="420"/><line x1="110" y1="402" x2="110" y2="430"/></g>
+    </g>
+  </defs>
+
+  <g class="b1" transform="translate(250,20)">
+    <use href="#banner"/>
+    <!-- embudo data lab -->
+    <g fill="none" stroke="#fff" stroke-width="2">
+      <path d="M-24 112 H24 L6 140 V158 L-6 164 V140 Z"/>
+      <line x1="-16" y1="120" x2="16" y2="120" stroke="#8b949e"/>
+    </g>
+    <circle cx="0" cy="168" r="2.5" fill="#fff" class="drip"/>
+    <text x="0" y="226" text-anchor="middle" class="t">DATATHON</text>
+    <text x="0" y="266" text-anchor="middle" class="s">1er puesto · Reto Seguridad</text>
+    <text x="0" y="288" text-anchor="middle" class="m">Datathon del Pacífico · Cali 2023</text>
+    <text x="0" y="308" text-anchor="middle" class="m">— Data Lab —</text>
+    <clipPath id="c1"><use href="#tela"/></clipPath>
+    <g clip-path="url(#c1)"><rect class="shine" x="-210" y="52" width="80" height="360" fill="url(#sh)"/></g>
+  </g>
+
+  <g class="b2" transform="translate(750,20)">
+    <use href="#banner"/>
+    <!-- antena + olas -->
+    <g fill="none" stroke="#fff" stroke-width="2">
+      <path d="M-14 118 A16 16 0 0 1 10 102"/><line x1="-2" y1="110" x2="-12" y2="130"/>
+      <g class="wave"><path d="M-30 150 Q-20 140 -10 150 T10 150 T30 150"/><path d="M-30 162 Q-20 152 -10 162 T10 162 T30 162" stroke="#8b949e"/></g>
+    </g>
+    <circle cx="10" cy="102" r="2.5" fill="#fff" class="glow"/>
+    <text x="0" y="226" text-anchor="middle" class="t">HACKATHON</text>
+    <text x="0" y="266" text-anchor="middle" class="s">Finalista · Top 3</text>
+    <text x="0" y="286" text-anchor="middle" class="s">Erosión costera</text>
+    <text x="0" y="308" text-anchor="middle" class="m">Hackathon UNGRD · PNUD 2026</text>
+    <clipPath id="c2"><use href="#tela"/></clipPath>
+    <g clip-path="url(#c2)"><rect class="shine" x="-210" y="52" width="80" height="360" fill="url(#sh)"/></g>
+  </g>
+</svg>
